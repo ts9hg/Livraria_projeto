@@ -9,7 +9,7 @@ class Autor (models.Model):
     nacionality = models.CharField(max_length=50, null= True, blank= True)
     biography = models.TextField(null= True, blank=True)
     def __str__(self):
-        return self.name
+        return f'{self.name} {self.s_name}'
     
 class Publisher (models.Model):
     name = models.CharField(max_length=100)
